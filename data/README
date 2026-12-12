@@ -4,7 +4,14 @@ experiments with (i)posets:
 - gpiN.txt: all gp-iposets, up to isomorphism, on N points
 - gpwinkN.txt: all gp-Winkowskis, up to isomorphism, on N points
 - spN.txt: all sp-posets, up to isomorphism, on N points
-- forbidden.txt: all known forbidden substructures for gp-posets
+- forbidden-gp.txt: all known forbidden substructures for gp-posets
+- forbidden-*.txt: forbidden substructures for
+  * (gps) gps-posets
+  * (ioc21) interval orders on 2+1-free posets
+  * (iocx) interval orders on X-free posets
+  * (ioio) interval orders on interval orders
+  * (iosp) interval orders on sp-posets (same as gps)
+  * (ioiocapiosp) posets which are interval orders on both interval orders and sp-posets
 
 The file format is that of McKay's posetsN.txt files, except that
 all numbers are in hexadecimal and interfaces are indicated last.
